@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>رسالة حب من القلب</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Password Gate -->
+    <div id="passwordGate" class="password-gate">
+      <div class="gate-content">
+        <div class="hologram-lock">
+          <div class="lock-icon">🔒</div>
+          <div class="lock-glow"></div>
+        </div>
+        <h1 class="gate-title">مرحباً بك</h1>
+        <p class="gate-subtitle">أدخل الرمز السري لفتح الرسالة</p>
+        <div class="password-input-container">
+          <input
+            type="password"
+            id="passwordInput"
+            class="password-input"
+            placeholder="••••••"
+            maxlength="6"
+            autocomplete="off"
+          />
+          <div class="input-glow"></div>
+        </div>
+        <button id="unlockBtn" class="unlock-btn">
+          <span>فتح</span>
+          <div class="btn-glow"></div>
+        </button>
+        <div id="errorMsg" class="error-msg"></div>
+      </div>
+      <div class="gate-particles"></div>
+    </div>
+
+    <!-- Main Content (Hidden until unlock) -->
+    <div id="mainContent" class="main-content hidden">
+      <!-- Aurora Background -->
+      <div class="aurora-bg">
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+      </div>
+
+      <!-- Particle Rain -->
+      <div class="particle-rain" id="particleRain"></div>
+
+      <!-- Floating Hearts -->
+      <div class="floating-hearts" id="floatingHearts"></div>
+
+      <!-- Stardust Trail -->
+      <canvas id="stardustCanvas" class="stardust-canvas"></canvas>
+
+      <!-- Main Container -->
+      <div class="container">
+        <!-- Header -->
+        <header class="header">
+          <div class="hologram-title">
+            <h1 class="main-title">رسالة من القلب</h1>
+            <div class="title-glow"></div>
+          </div>
+        </header>
+
+        <!-- Main Message Panel -->
+        <section class="message-panel glass-panel">
+          <div class="panel-glow"></div>
+          <div class="message-content" id="messageContent">
+            <div class="typewriter-text" id="typewriterText"></div>
+          </div>
+          <div class="cosmic-divider"></div>
+        </section>
+
+        <!-- Oath Section -->
+        <section class="oath-section glass-panel">
+          <div class="panel-glow"></div>
+          <h2 class="oath-title">عهد بيني وبينك</h2>
+          <p class="oath-text">علي عهدنا حتي نموت</p>
+          <div class="oath-hearts">
+            <span class="heart-icon">💕</span>
+            <span class="heart-icon">💖</span>
+            <span class="heart-icon">💕</span>
+          </div>
+        </section>
+
+        <!-- Romantic Cards -->
+        <section class="romantic-cards">
+          <div class="card glass-panel interactive-card" data-message="card1">
+            <div class="panel-glow"></div>
+            <p class="card-text">إنتي روحي اللي ماشية على هيئة بشر.</p>
+            <div class="card-shine"></div>
+          </div>
+          <div class="card glass-panel interactive-card" data-message="card2">
+            <div class="panel-glow"></div>
+            <p class="card-text">كل لحظة معاكي بتنور حياتي أكتر.</p>
+            <div class="card-shine"></div>
+          </div>
+          <div class="card glass-panel interactive-card" data-message="card3">
+            <div class="panel-glow"></div>
+            <p class="card-text">قلبي اتخلق علشان يحبك.</p>
+            <div class="card-shine"></div>
+          </div>
+          <div class="card glass-panel interactive-card" data-message="card4">
+            <div class="panel-glow"></div>
+            <p class="card-text">وجودك هو المعنى.</p>
+            <div class="card-shine"></div>
+          </div>
+        </section>
+
+        <!-- Memory Crystals -->
+        <section class="memory-crystals">
+          <h3 class="crystals-title">ذكريات مضيئة</h3>
+          <div class="crystals-grid">
+            <div class="crystal interactive-heart" data-crystal="1">
+              <div class="crystal-core">💎</div>
+              <div class="crystal-glow"></div>
+            </div>
+            <div class="crystal interactive-heart" data-crystal="2">
+              <div class="crystal-core">✨</div>
+              <div class="crystal-glow"></div>
+            </div>
+            <div class="crystal interactive-heart" data-crystal="3">
+              <div class="crystal-core">🌟</div>
+              <div class="crystal-glow"></div>
+            </div>
+            <div class="crystal interactive-heart" data-crystal="4">
+              <div class="crystal-core">💫</div>
+              <div class="crystal-glow"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <div class="footer-glow"></div>
+          <p class="copyright">تحفظ الحقوق للمهندس حمدي محمد — 12/12</p>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Audio Element (Hidden) -->
+    <audio id="bgMusic" preload="none">
+      <source src="https://dl.nghmaty.com/serv1/songs/sha3by/Tarek.El-She5/Tarek.El-She5%20-%20Ya%20Sed%20El%20-Nas.Mohamed.Zyead.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="main.js"></script>
+  </body>
+</html>
